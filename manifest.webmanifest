@@ -1,8 +1,10 @@
 {
-  "name": "Shape 2.0 DEV",
-  "short_name": "Shape DEV",
+  "name": "Shape 2.0",
+  "short_name": "Shape",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "background_color": "#090b10",
-  "theme_color": "#090b10"
+  "background_color": "#090d12",
+  "theme_color": "#090d12",
+  "description": "Seu espaço de alimentação, treinamento e evolução."
 }
