@@ -1,0 +1,8 @@
+{
+  "name": "Shape 2.0 DEV",
+  "short_name": "Shape DEV",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090b10",
+  "theme_color": "#090b10"
+}
