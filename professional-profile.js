@@ -172,9 +172,8 @@
     const target = $('pageContent');
     if (!target) return;
     const observer = new MutationObserver(() => {
-      if ($('pageTitle')?.textContent?.trim() === 'Perfil') {
-        $('shapeProfessionalProfile')?.remove();
-        renderProfessionalProfile();
+    if ($('pageTitle')?.textContent?.trim() === 'Perfil') {
+  renderProfessionalProfile();
       } else {
         $('shapeProfessionalProfile')?.remove();
       }
